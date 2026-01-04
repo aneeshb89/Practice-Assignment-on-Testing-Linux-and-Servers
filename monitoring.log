@@ -1,0 +1,58 @@
+===== Disk Usage =====
+Filesystem           Size  Used Avail Use% Mounted on
+/dev/mapper/cs-root   17G  4.9G   13G  29% /
+devtmpfs             1.8G     0  1.8G   0% /dev
+tmpfs                1.8G   84K  1.8G   1% /dev/shm
+tmpfs                731M  9.3M  722M   2% /run
+tmpfs                1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+/dev/sda2            960M  420M  541M  44% /boot
+tmpfs                366M  140K  366M   1% /run/user/1000
+/dev/sr0              51M   51M     0 100% /run/media/aneesh/VBox_GAs_7.2.4
+tmpfs                366M   56K  366M   1% /run/user/0
+19M	/home
+===== NMON CPU Usage =====
+CPU001,CPU 1 Centos10,User%,Sys%,Wait%,Idle%,Steal%
+CPU002,CPU 2 Centos10,User%,Sys%,Wait%,Idle%,Steal%
+CPU003,CPU 3 Centos10,User%,Sys%,Wait%,Idle%,Steal%
+CPU004,CPU 4 Centos10,User%,Sys%,Wait%,Idle%,Steal%
+CPU_ALL,CPU Total Centos10,User%,Sys%,Wait%,Idle%,Steal%,Busy,CPUs
+CPU001,T0001,0.0,10.4,0.0,89.6,0.0
+CPU002,T0001,3.8,8.1,0.0,88.1,0.0
+CPU003,T0001,5.6,11.1,0.6,82.7,0.0
+CPU004,T0001,6.7,14.1,0.0,79.1,0.0
+CPU_ALL,T0001,4.2,10.8,0.0,85.0,0.0,,4
+===== NMON Memory Usage =====
+MEM,Memory MB Centos10,memtotal,hightotal,lowtotal,swaptotal,memfree,highfree,lowfree,swapfree,memshared,cached,active,bigfree,buffers,swapcached,inactive
+MEM,T0001,3652.8,-0.0,-0.0,2048.0,751.0,-0.0,-0.0,2048.0,16.1,1203.8,1523.8,-1.0,4.3,0.0,802.6
+===== NMON Process Usage =====
+PROC,Processes Centos10,Runnable,Blocked,pswitch,syscall,read,write,fork,exec,sem,msg
+PROC,T0001,1,0,0.0,-1.0,-1.0,-1.0,0.0,-1.0,-1.0,-1.0
+===== Disk Usage =====
+Filesystem           Size  Used Avail Use% Mounted on
+/dev/mapper/cs-root   17G  4.9G   13G  29% /
+devtmpfs             1.8G     0  1.8G   0% /dev
+tmpfs                1.8G   84K  1.8G   1% /dev/shm
+tmpfs                731M  9.3M  722M   2% /run
+tmpfs                1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+/dev/sda2            960M  420M  541M  44% /boot
+tmpfs                366M  140K  366M   1% /run/user/1000
+/dev/sr0              51M   51M     0 100% /run/media/aneesh/VBox_GAs_7.2.4
+tmpfs                366M   56K  366M   1% /run/user/0
+19M	/home
+===== NMON CPU Usage =====
+CPU001,CPU 1 Centos10,User%,Sys%,Wait%,Idle%,Steal%
+CPU002,CPU 2 Centos10,User%,Sys%,Wait%,Idle%,Steal%
+CPU003,CPU 3 Centos10,User%,Sys%,Wait%,Idle%,Steal%
+CPU004,CPU 4 Centos10,User%,Sys%,Wait%,Idle%,Steal%
+CPU_ALL,CPU Total Centos10,User%,Sys%,Wait%,Idle%,Steal%,Busy,CPUs
+CPU001,T0001,4.4,10.0,0.0,85.6,0.0
+CPU002,T0001,4.4,9.4,0.0,86.2,0.0
+CPU003,T0001,6.9,13.2,0.0,79.9,0.0
+CPU004,T0001,0.0,12.4,0.0,87.6,0.0
+CPU_ALL,T0001,3.9,11.4,0.0,84.7,0.0,,4
+===== NMON Memory Usage =====
+MEM,Memory MB Centos10,memtotal,hightotal,lowtotal,swaptotal,memfree,highfree,lowfree,swapfree,memshared,cached,active,bigfree,buffers,swapcached,inactive
+MEM,T0001,3652.8,-0.0,-0.0,2048.0,750.9,-0.0,-0.0,2048.0,16.1,1206.7,1523.8,-1.0,4.3,0.0,805.5
+===== NMON Process Usage =====
+PROC,Processes Centos10,Runnable,Blocked,pswitch,syscall,read,write,fork,exec,sem,msg
+PROC,T0001,1,0,0.0,-1.0,-1.0,-1.0,0.0,-1.0,-1.0,-1.0
